@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+    color: #333;
+}
+
+header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.lista-favoritos {
+    list-style: decimal;
+    padding-left: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.lista-favoritos li {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.lista-favoritos li img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+ .cor-teste{
+
+    color:#d95384;
+ }
+
+.lista-favoritos li:nth-child(1) { border-left: 6px solid #FF5733; }
+.lista-favoritos li:nth-child(2) { border-left: 6px solid #33C1FF; }
+.lista-favoritos li:nth-child(3) { border-left: 6px solid #75FF33; }
+.lista-favoritos li:nth-child(4) { border-left: 6px solid #FF33A8; }
+.lista-favoritos li:nth-child(5) { border-left: 6px solid #FFC133; }
+.lista-favoritos li:nth-child(6) { border-left: 6px solid #8E33FF; }
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
